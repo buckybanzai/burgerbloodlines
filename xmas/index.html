@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Xmas Guide">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#e8efeb">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFQ0lEQVR42u3dv05UQRTH8dkT1AQoJAErYmFlLLU3oZDehtbGyifwEXwCKxufwB4LEntbQ0VBqKSAAkzQQgsSsi7L7Oy98+fMOd9ft+FCduZ+7pm5f+YyWd3cC4TMi9AFBBwEHAQcBBwEHAQcBBwEHBZz+f2CTgDHHBbXMvABjljBuIECDgrGBUMMOJbe/c5LiFAwmKWCY9TO9llChILBiS44CDiiWXux3vDXwUHAQcDByOJ2TKFyEHAQcJQbIByOKVQOAg4CjkLDhM8xhcpBYllx2/LrerDx8Xd8s7N39xlWPGahjMRtwEHAQdmgeDjHsez+9ulDkIEPcBBwlCwA3oqHIAMf4CDgKH/Q+ykeggx8uMZRYl968MGcgzjGUe4QN188BBn4YFgh4Kh+WBsuHoIMfPjCUX9vmfTBnIN4wtHqILZXPAQZ+GBYIb5xaDhwLRUPQQY+jOPQtj9s+GDOQUzj0HmYGigeggx8MKwQZzj0H5pdF4/J6uYeMkIIJ5//TH/cfnMv4x/v9CUfveLIKGOGRSEiPfrwPueIyFj4U+YclstGyr7P5aPHyYcwCeWbM6wMLwluBxfh4OP7W8Bh425WR60Q+pS2MOcgRnGUONTSL3DlvVraUfEQijDtYlgZWBJKlA2GlT4Or/i+Ly1DefFQfeOtZt8VvSsb+rwnpxeHq5c66vTBqSzpDYe3dwXrbK/QU7SaYYX0j8Pzv83S1nahd+iBDnAgQ1s/MOcg6nFQNhT2htAX+GBYIR3ioGyo7RlBBj404kCG8l5izkH04aBs6O+r/l7B0LWqvl7EwHLI/3J1fI5slkPeKQMfLIeM1Qx8eF/xFh9N8MGpbMxBaR/g0H6QxQUU9cFySL09eHV8nrLvEzdjxZtGGSdPz6Y/bh9uFDplffD4ISveupExwyKdyOBK4M2H2JMR/+mYMcLb+CL2ZES2Gb93XflYcTUDzfV35o4vL9e/TH/8dvF6QNtVjS+65hwDZqDx3Ew+sh/x0z5mWIwkoseHeL7MleVvRmQs/CnXORoPKOVmCVfH5yn7flkfLGrqXgbrVnh+J5ZXzw4StxwwuLBuZUgvJF4DDSFs7U8CTweyNCHw9ChLE9KLR+9lw/XShJFtjvswI6Otj46vc2wfbtwmsrU/qSbj64+dxC0HXAoLbi+fZzwUrn2Yf2qryZV1MVAkG8pIKR65ykb9wUWQUdRH3gGlso+qN97syQh3XxO7QZP9EaFq40s9HLZlhLqPkNXxIcgIHd4WrjO+SHcyij4OXtRH3q9dwYd0JyPwZEktHxJ8P7NDK5rhyEjb0mWujG0pWjwEGfiojQMZBnwIMvARelwru/r+Z3CQXx8e8fQ5MjprqdBftLcnHN5kqG21rjmHTxZqpyCCDEqIdhzIUNgbQl/gQy8OZKjtGUEGPjSercy0/PRgbfrj1s4lONqevzTDMS1jhgVElPhogyNRhjcfp7t/I4s66/togGMpGU58zLC4i0hlH8IMVLOMmZ9W7r16leN2wxLLhu3iEZfRdogRCganuC1xIGNk2Zi7ZYVeFWRQP9rgQEbXPqTh906fY3IprIkPoWbgoyqO9O+aUhIMl43015ct3LKED2muOL7vGVAa1o/MF8HGfD+3d2UXntAu9X7EjNfHcuJgnlH63kplH3lwwKLCXdn6RDLgQEYw+hSIIIMpahEcyLDtQ5CBj8xzjn5lvN0/GvPrn3af+Jl/rBh7pcTiPD8y+S6NwL/UIOAg4CDgIOAg4CDgIAQcBBwEHAQcJLh7DymhchBwEHAQcBBwEAIOsjD/AG/4xf246NBAAAAAAElFTkSuQmCC">
+<title>Vintage Christmas Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=VT323&display=swap">
+<style>
+  /* Layout: a 1990 cable channel guide in Christmas colors. A "now showing" panel on top, tabs below (Guide, Month, To do). One dark-blue look by design, with a VCR on-screen display as the single gimmick. */
+  :root {
+    --bg: #e8efeb;
+    --panel: #d42b3a;
+    --panel-2: #a81a2a;
+    --row: #fbfdfc;
+    --ink: #0f4a2a;
+    --line: #f4d77e;
+    --fg: #10261a;
+    --muted: #3e5d4d;
+    --yellow: #ffe14a;
+    --cyan: #c8ffe0;
+    --green: #0b7a35;
+    --blue: #3f6f86;
+    --fg-dark: #10261a;
+    --red: #ff5a5a;
+    --chip-red: #d91f2b;
+    --chip-green: #0b7a35;
+    --chip-blue: #b8861b;
+    --display: "Bowlby One", "Arial Black", Impact, sans-serif;
+    --mono: "VT323", "Courier New", monospace;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 22px/1.15 var(--mono);
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    -webkit-text-size-adjust: 100%;
+  }
+  body::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50;
+    background: repeating-linear-gradient(to bottom, rgba(15,74,42,.07) 0 1px, transparent 1px 3px);
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  button { font: inherit; color: inherit; }
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--panel); outline-offset: 2px; }
+
+  /* masthead */
+  .bulbs { position: relative; display: flex; justify-content: space-between; height: 30px; padding-top: 8px; overflow: hidden; margin-top: 10px; }
+  .bulbs::before { content: ""; position: absolute; left: 0; right: 0; top: 4px; height: 2px; background: #0f4a2a; }
+  .bulbs i { width: 12px; height: 18px; border-radius: 50% 50% 46% 46%; background: currentColor; box-shadow: 0 0 10px currentColor; display: block; flex: none; margin-top: 2px; }
+  .bulbs i:nth-child(4n+1) { color: #ff4b4b; }
+  .bulbs i:nth-child(4n+2) { color: #ffd23f; }
+  .bulbs i:nth-child(4n+3) { color: #3be07b; }
+  .bulbs i:nth-child(4n+4) { color: #59b6ff; }
+  @media (prefers-reduced-motion: no-preference) {
+    .bulbs i:nth-child(2n) { animation: tw 2.6s steps(1) infinite; }
+    @keyframes tw { 50% { opacity: .45; } }
+  }
+  h1 {
+    font-family: var(--display); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(30px, 9.5vw, 56px); line-height: 1.02; margin: 10px 0 12px; color: var(--panel);
+    text-shadow: 3px 3px 0 var(--ink); text-wrap: balance;
+  }
+  .osd {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px;
+    font-size: 26px; letter-spacing: .05em; color: var(--ink); text-shadow: 1px 1px 0 #fff;
+  }
+
+  /* now showing */
+  .now { --muted: #ffe3e5; color: #fff; margin: 18px 0 20px; border: 3px solid var(--ink); background: linear-gradient(180deg, var(--panel), var(--panel-2)); box-shadow: 5px 5px 0 var(--ink); }
+  .now-bar { white-space: nowrap; overflow: hidden; font-size: clamp(16px, 4.8vw, 22px); display: flex; justify-content: space-between; gap: 12px; background: var(--ink); color: var(--cyan); padding: 3px 12px; letter-spacing: .05em; text-transform: uppercase; }
+  .now-body { padding: 14px 14px 16px; display: grid; gap: 14px; }
+  .date-big { font-family: var(--display); font-size: clamp(26px, 7.5vw, 40px); line-height: 1; color: var(--yellow); text-shadow: 2px 2px 0 var(--ink); }
+  .chip { display: inline-block; padding: 0 8px; margin-right: 8px; font-size: 20px; letter-spacing: .1em; text-transform: uppercase; color: #fff; vertical-align: 2px; }
+  .chip.big { background: var(--panel); }
+  .chip.fam { background: var(--chip-green); }
+  .chip.tv { background: var(--chip-blue); }
+  .chip.par { background: #fff; color: var(--panel-2); font-weight: 700; }
+  .ev-line { font-size: 26px; }
+  .slot { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 16px; align-items: start; }
+  .slot .t { font-size: 34px; color: var(--yellow); white-space: nowrap; line-height: 1; padding-top: 2px; }
+  .slot .ttl { font-family: var(--display); font-size: clamp(19px, 5.2vw, 30px); line-height: 1.12; display: grid; gap: 6px; }
+  .slot .ttl span::before { content: "\25B6\00a0"; color: var(--cyan); font-size: .7em; }
+  .slot.flex .ttl { font-family: var(--mono); font-size: 26px; color: var(--muted); }
+  .slot.flex .ttl span::before { content: ""; }
+  .none { color: var(--muted); font-size: 24px; }
+  .note { color: var(--muted); font-size: 23px; }
+  .ctl { display: flex; flex-wrap: nowrap; gap: 8px; justify-content: space-between; }
+  .btn { background: var(--ink); border: 2px solid var(--line); padding: 4px 6px; flex: 1 1 0; min-width: 0; white-space: nowrap; min-height: 44px; font-size: clamp(16px, 4.6vw, 24px); letter-spacing: .02em; text-transform: uppercase; cursor: pointer; }
+  .btn:hover { border-color: var(--yellow); }
+  .btn[aria-pressed="true"] { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
+
+  /* tabs */
+  .tabs { display: flex; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); border-bottom: 3px solid var(--ink); margin-bottom: 14px; }
+  .tab { flex: 1; background: none; border: 0; padding: 8px 4px 6px; font-size: 26px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); cursor: pointer; }
+  .tab[aria-selected="true"] { background: var(--panel); color: #fff; }
+
+  /* guide list */
+  .week { background: var(--ink); color: var(--cyan); padding: 3px 10px; margin-top: 16px; letter-spacing: .1em; text-transform: uppercase; font-size: 21px; }
+  .row { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; gap: 12px; align-items: start; padding: 10px; background: var(--row); border-bottom: 2px solid var(--ink); cursor: pointer; }
+  .row:hover { background: #eef5f1; }
+  .row.sel { outline: 3px solid var(--panel); outline-offset: -3px; }
+  .row.past .rc { opacity: .62; }
+  .rd { text-align: center; background: var(--ink); padding: 3px 0 4px; }
+  .rd b { display: block; font-family: var(--display); font-weight: 400; font-size: 26px; line-height: 1; color: var(--yellow); }
+  .rd span { font-size: 19px; color: var(--cyan); letter-spacing: .08em; }
+  .rd.today { background: var(--panel); }
+  .rd.today span { color: #fff; }
+  .rc { min-width: 0; display: grid; gap: 4px; }
+  .rc .ev { font-size: 23px; }
+  .rc .tv { font-size: 23px; overflow-wrap: anywhere; }
+  .rc .tv .tm { color: var(--panel-2); font-weight: 700; margin-right: 8px; }
+  .rc .tv.flex { color: var(--muted); }
+  .sq { display: inline-block; width: 10px; height: 10px; margin-right: 8px; }
+  .sq.big { background: var(--red); } .sq.fam { background: var(--green); }
+  .chk { width: 44px; height: 44px; background: #fff; border: 2px solid var(--ink); font-size: 30px; line-height: 1; color: var(--yellow); cursor: pointer; padding: 0; }
+  .chk[aria-pressed="true"] { background: var(--green); color: #fff; border-color: var(--ink); }
+  .nochk { width: 44px; }
+
+  /* month */
+  .mname { font-family: var(--display); font-weight: 400; font-size: 28px; color: var(--panel); margin: 20px 0 8px; text-shadow: 2px 2px 0 #fff; }
+  .mgrid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+  .mdow { text-align: center; color: var(--blue); font-size: 19px; letter-spacing: .06em; }
+  .mcell { min-height: 62px; background: var(--row); border: 2px solid transparent; padding: 3px 5px 5px; display: flex; flex-direction: column; justify-content: space-between; text-align: left; font-size: 22px; min-width: 0; }
+  button.mcell { cursor: pointer; }
+  button.mcell:hover { background: #eef5f1; }
+  .mcell.out { background: transparent; color: #a9bbb1; }
+  .mcell.today { background: var(--panel); color: #fff; }
+  .mcell.today .ok { color: var(--yellow); }
+  .mcell.sel { border-color: var(--ink); }
+  .mcell .top { display: flex; justify-content: space-between; align-items: baseline; }
+  .mcell .ok { color: var(--green); font-size: 20px; }
+  .dots { display: flex; gap: 4px; flex-wrap: wrap; }
+  .dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+  .dots .d-big { background: var(--red); } .dots .d-fam { background: var(--green); } .dots .d-tv { background: var(--blue); }
+  .mcell.today .dots i { box-shadow: 0 0 0 1.5px #fff; }
+  .mkey { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; color: var(--muted); font-size: 21px; }
+  .mkey span { display: inline-flex; align-items: center; gap: 7px; }
+  .mkey .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  /* to do */
+  .todo { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .todo label { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px; align-items: start; background: var(--row); padding: 10px 12px; cursor: pointer; border-bottom: 2px solid var(--ink); }
+  .todo input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--green); }
+  .todo .tt { font-size: 24px; }
+  .todo small { display: block; color: var(--muted); font-size: 21px; }
+  .todo input:checked + span .tt { color: var(--muted); text-decoration: line-through; }
+  .ref { margin-top: 18px; color: #fff; border: 3px solid var(--panel); background: var(--ink); padding: 10px 14px; }
+  .ref h2 { font-family: var(--display); font-weight: 400; font-size: 20px; color: var(--yellow); margin: 0 0 6px; text-transform: uppercase; }
+  .ref p { margin: 0; font-size: 24px; }
+
+  /* VHS tracking band */
+  .vhs { position: fixed; left: 0; right: 0; top: 0; height: 90px; pointer-events: none; z-index: 60; opacity: 0; will-change: transform;
+    background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 38%, rgba(15,74,42,.16) 52%, rgba(255,255,255,.35) 60%, rgba(255,255,255,0) 100%); }
+  .vhs::after { content: ""; position: absolute; left: 0; right: 0; top: 52%; height: 2px; background: rgba(255,255,255,.8); }
+  @media (prefers-reduced-motion: reduce) { .vhs { display: none; } }
+</style>
+</head>
+<body>
+<div class="vhs" id="vhs" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="bulbs" id="bulbs" aria-hidden="true"></div>
+  <h1>Vintage Christmas Guide</h1>
+  <div class="osd" aria-live="off"><span>PLAY &#9654;</span><span id="clock">&nbsp;</span></div>
+
+  <section class="now" id="now" aria-label="Now showing"></section>
+
+  <div class="tabs" role="tablist" aria-label="Guide sections">
+    <button class="tab" role="tab" id="tab-guide" data-tab="guide" aria-controls="panel-guide" aria-selected="true">Guide</button>
+    <button class="tab" role="tab" id="tab-month" data-tab="month" aria-controls="panel-month" aria-selected="false">Month</button>
+    <button class="tab" role="tab" id="tab-todo" data-tab="todo" aria-controls="panel-todo" aria-selected="false">To do</button>
+  </div>
+
+  <div id="panel-guide" role="tabpanel" aria-labelledby="tab-guide"></div>
+  <div id="panel-month" role="tabpanel" aria-labelledby="tab-month" hidden></div>
+  <div id="panel-todo" role="tabpanel" aria-labelledby="tab-todo" hidden></div>
+</div>
+
+<script>
+(function () {
+  var DOW = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
+  var MON = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+  var MONLONG = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var YEAR = 2026;
+
+  // m, d, event text, event kind (big|fam), movie or special, time, parents only, note
+  function D(m, d, ev, k, tv, t, p, n) { return { m: m, d: d, ev: ev || "", k: k || "", tv: tv || "", t: t || "7:30 PM", p: !!p, n: n || "" }; }
+  var FLEX = "Flex night: rewatch a favorite";
+  var entries = [
+    D(11,9,"Help Mom put up her tree","fam"),
+    D(11,21,""),
+    D(11,22,""), D(11,23,""), D(11,24,""), D(11,25,""),
+        D(11,26,"Thanksgiving","big"),
+    D(11,27,"Black Friday shopping + mall decorations","big"),
+    D(11,28,"Make Christmas decorations","fam"),
+    D(11,29,"Put up Christmas inside + vinyl music + hot chocolate","fam","Frosty the Snowman + 'Twas the Night Before Christmas"),
+    D(11,30,"","","The Santa Clause"),
+    D(12,1,"Advent calendar starts","fam","Deck the Halls"),
+    D(12,2,"","","The Santa Clause 2"),
+    D(12,3,"","","The Santa Clause 3"),
+    D(12,4,"Christmas lights drive #1","fam","The Muppet Christmas Carol"),
+    D(12,5,"Write + mail Christmas cards","fam","Christmas with the Kranks"),
+    D(12,6,"Put up outdoor lights + letters to Santa","fam","Santa Claus Is Comin' to Town + The Year Without a Santa Claus","",0,"Lights: road-facing top section, 180 ft."),
+    D(12,7,"","","The Night Before"),
+    D(12,8,"","","Planes, Trains & Automobiles"),
+    D(12,9,"","","A Christmas Story"),
+    D(12,10,"","","Jingle All the Way"),
+    D(12,11,"Christmas lights drive #2","fam","It's a Wonderful Life","7:00 PM",0,"Long one. Start early."),
+    D(12,12,"Baking + cookie decorating","fam","How the Grinch Stole Christmas (1966) + A Garfield Christmas"),
+    D(12,13,"Pop-up book + family Christmas stories","fam","National Lampoon's Christmas Vacation"),
+    D(12,14,"","","A Muppet Family Christmas"),
+    D(12,15,"","","Sitcom night: Seinfeld “The Strike” + Everybody Loves Raymond “The Toaster”"),
+    D(12,16,"","","The Christmas Chronicles","7:15 PM",0,"About 104 minutes."),
+    D(12,17,"","","Elf"),
+    D(12,18,"Wrap gifts (real paper)","fam","8 Bit Christmas","",0,"Watch while wrapping."),
+    D(12,19,"Christmas lights drive #3","fam","Gremlins","",0,"After Frankie's bedtime if you'd rather."),
+    D(12,20,"Watch our home videos","fam","The Nice Guys","9:15 PM",1,"After bedtime. Sitcom night with Frankie instead if you prefer."),
+    D(12,21,"","","Santa Claus: The Movie","7:00 PM",0,"About 107 minutes."),
+    D(12,22,"","","Home Alone"),
+    D(12,23,"Stockings + final wrapping","fam","Office Christmas Party","9:15 PM",1,"After Frankie's bedtime."),
+    D(12,24,"Christmas Eve: church, milk, cookies + carrots, new pajamas","big","A Charlie Brown Christmas + Rudolph the Red-Nosed Reindeer","",0,"Read The Night Before Christmas."),
+    D(12,25,"Christmas Day","big","Home Alone 2"),
+    D(12,26,"Time off: rewatch favorites + home videos","fam","Bad Santa","9:15 PM",1,"After Frankie's bedtime."),
+    D(12,27,"Time off","fam","The Family Stone"), D(12,28,"Time off","fam","Jack Frost"), D(12,29,"Time off","fam","Bad Santa 2","9:15 PM",1,"After Frankie's bedtime."), D(12,30,"Time off","fam"), D(12,31,"Time off","fam")
+  ];
+  var byKey = {}, idx = {};
+  entries.forEach(function (e, i) { e.key = e.m + "-" + e.d; e.date = new Date(YEAR, e.m - 1, e.d); byKey[e.key] = e; idx[e.key] = i; });
+
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+  function $(id) { return document.getElementById(id); }
+  var reduce = false;
+  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+
+  // storage (per viewer, may be unavailable)
+  function load(k, fallback) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  var watched = load("vcg-watched", {});
+  var prep = load("vcg-prep", {});
+
+  // today and default selection
+  function dayStart(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  var today = dayStart(new Date());
+  var todayKey = today.getFullYear() === YEAR ? (today.getMonth() + 1) + "-" + today.getDate() : "";
+  function pickDefault() {
+    if (byKey[todayKey]) return todayKey;
+    for (var i = 0; i < entries.length; i++) { if (entries[i].date >= today) return entries[i].key; }
+    return entries[entries.length - 1].key;
+  }
+  var sel = pickDefault();
+
+  function dateLabel(e) { return DOW[e.date.getDay()] + " " + MON[e.m - 1] + " " + e.d; }
+  function titles(tv) { return tv.split(" + "); }
+
+  // now showing
+  function renderNow() {
+    var e = byKey[sel], box = $("now");
+    clear(box);
+    var isToday = e.key === todayKey;
+    var when = isToday ? "Tonight" : (e.date < today ? "Earlier" : "Coming up");
+    var bar = el("div", "now-bar");
+    bar.appendChild(el("span", "", "Now showing: " + when));
+    bar.appendChild(el("span", "", "Ch 25"));
+    box.appendChild(bar);
+
+    var body = el("div", "now-body");
+    body.appendChild(el("div", "date-big", dateLabel(e)));
+
+    if (e.ev) {
+      var evl = el("div", "ev-line");
+      evl.appendChild(el("span", "chip " + (e.k || "fam"), e.k === "big" ? "Big day" : "Family"));
+      evl.appendChild(document.createTextNode(e.ev));
+      body.appendChild(evl);
+    }
+    if (e.tv) {
+      var isFlex = e.tv === FLEX;
+      var slot = el("div", "slot" + (isFlex ? " flex" : ""));
+      slot.appendChild(el("div", "t", e.t));
+      var ttl = el("div", "ttl");
+      titles(e.tv).forEach(function (t) { ttl.appendChild(el("span", "", t)); });
+      slot.appendChild(ttl);
+      body.appendChild(slot);
+      if (e.p) { var pc = el("div"); pc.appendChild(el("span", "chip par", "Parents only")); body.appendChild(pc); }
+    } else {
+      body.appendChild(el("div", "none", "No movie tonight."));
+    }
+    if (e.n) body.appendChild(el("div", "note", e.n));
+
+    var ctl = el("div", "ctl");
+    var i = idx[e.key];
+    var prev = el("button", "btn", "◀ Prev");
+    prev.type = "button"; prev.setAttribute("aria-label", "Previous listing");
+    prev.disabled = i === 0; if (prev.disabled) prev.style.opacity = ".4";
+    prev.addEventListener("click", function () { go(entries[i - 1].key); });
+    ctl.appendChild(prev);
+    if (e.tv) {
+      var w = el("button", "btn", watched[e.key] ? "Seen ✓" : "Mark seen");
+      w.type = "button"; w.setAttribute("aria-pressed", watched[e.key] ? "true" : "false");
+      w.addEventListener("click", function () { toggleWatched(e.key); });
+      ctl.appendChild(w);
+    }
+    var next = el("button", "btn", "Next ▶");
+    next.type = "button"; next.setAttribute("aria-label", "Next listing");
+    next.disabled = i === entries.length - 1; if (next.disabled) next.style.opacity = ".4";
+    next.addEventListener("click", function () { go(entries[i + 1].key); });
+    ctl.appendChild(next);
+    body.appendChild(ctl);
+    box.appendChild(body);
+  }
+
+  function go(key) { sel = key; renderAll(); }
+  function toggleWatched(key) { if (watched[key]) delete watched[key]; else watched[key] = true; save("vcg-watched", watched); renderAll(); }
+  function toTop() { try { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); } catch (e) { window.scrollTo(0, 0); } }
+
+  // guide
+  function renderGuide() {
+    var box = $("panel-guide");
+    clear(box);
+    var lastWeek = "";
+    entries.forEach(function (e) {
+      var sun = new Date(e.date.getFullYear(), e.date.getMonth(), e.date.getDate() - e.date.getDay());
+      var wk = sun.getTime();
+      if (String(wk) !== lastWeek) {
+        lastWeek = String(wk);
+        box.appendChild(el("div", "week", "Week of " + MON[sun.getMonth()] + " " + sun.getDate()));
+      }
+      var row = el("div", "row" + (e.key === sel ? " sel" : "") + (e.date < today ? " past" : ""));
+      row.setAttribute("role", "button"); row.tabIndex = 0;
+      row.setAttribute("aria-label", dateLabel(e));
+      var rd = el("div", "rd" + (e.key === todayKey ? " today" : ""));
+      rd.appendChild(el("span", "", DOW[e.date.getDay()]));
+      rd.appendChild(el("b", "", String(e.d)));
+      row.appendChild(rd);
+      var rc = el("div", "rc");
+      if (e.ev) {
+        var ev = el("div", "ev");
+        ev.appendChild(el("i", "sq " + (e.k || "fam")));
+        ev.appendChild(document.createTextNode(e.ev));
+        rc.appendChild(ev);
+      }
+      if (e.tv) {
+        var isFlex = e.tv === FLEX;
+        var tv = el("div", "tv" + (isFlex ? " flex" : ""));
+        tv.appendChild(el("span", "tm", e.t));
+        tv.appendChild(document.createTextNode(e.tv + (e.p ? " (parents only)" : "")));
+        rc.appendChild(tv);
+      }
+      row.appendChild(rc);
+      if (e.tv) {
+        var c = el("button", "chk", watched[e.key] ? "✓" : "");
+        c.type = "button"; c.setAttribute("aria-pressed", watched[e.key] ? "true" : "false");
+        c.setAttribute("aria-label", "Mark " + dateLabel(e) + " watched");
+        c.addEventListener("click", function (ev2) { ev2.stopPropagation(); toggleWatched(e.key); });
+        row.appendChild(c);
+      } else { row.appendChild(el("span", "nochk")); }
+      var pick = function () { sel = e.key; renderAll(); toTop(); };
+      row.addEventListener("click", pick);
+      row.addEventListener("keydown", function (ev3) { if (ev3.key === "Enter" || ev3.key === " ") { ev3.preventDefault(); pick(); } });
+      box.appendChild(row);
+    });
+  }
+
+  // month
+  function monthGrid(m) {
+    var wrap = el("div");
+    wrap.appendChild(el("h2", "mname", MONLONG[m - 1] + " " + YEAR));
+    var g = el("div", "mgrid");
+    DOW.forEach(function (n) { g.appendChild(el("div", "mdow", n.charAt(0) + n.charAt(1).toLowerCase())); });
+    var first = new Date(YEAR, m - 1, 1).getDay();
+    var count = new Date(YEAR, m, 0).getDate();
+    for (var i = 0; i < first; i++) { var b = el("div", "mcell out"); b.setAttribute("aria-hidden", "true"); g.appendChild(b); }
+    for (var d = 1; d <= count; d++) {
+      (function (d) {
+        var key = m + "-" + d, e = byKey[key];
+        var isToday = key === todayKey;
+        var cell;
+        if (e) {
+          cell = el("button", "mcell" + (key === sel ? " sel" : "") + (isToday ? " today" : ""));
+          cell.type = "button"; cell.setAttribute("aria-label", dateLabel(e));
+          cell.addEventListener("click", function () { sel = key; renderAll(); toTop(); });
+        } else {
+          cell = el("div", "mcell out" + (isToday ? " today" : ""));
+        }
+        var top = el("div", "top");
+        top.appendChild(el("span", "", String(d)));
+        if (e && watched[key]) top.appendChild(el("span", "ok", "✓"));
+        cell.appendChild(top);
+        var dots = el("div", "dots");
+        if (e && e.ev) dots.appendChild(el("i", e.k === "big" ? "d-big" : "d-fam"));
+        if (e && e.tv) dots.appendChild(el("i", "d-tv"));
+        cell.appendChild(dots);
+        g.appendChild(cell);
+      })(d);
+    }
+    wrap.appendChild(g);
+    return wrap;
+  }
+  function renderMonth() {
+    var box = $("panel-month");
+    clear(box);
+    box.appendChild(monthGrid(11));
+    box.appendChild(monthGrid(12));
+    var key = el("div", "mkey");
+    [["d-big","Big day"],["d-fam","Family activity"],["d-tv","Movie or special"]].forEach(function (k) {
+      var s = el("span"); var dot = el("i", "dot"); dot.style.background = k[0] === "d-big" ? "var(--red)" : k[0] === "d-fam" ? "var(--green)" : "var(--blue)";
+      s.appendChild(dot); s.appendChild(document.createTextNode(k[1])); key.appendChild(s);
+    });
+    box.appendChild(key);
+  }
+
+  // to do
+  var prepItems = [
+    ["Find a used camcorder", "Facebook Marketplace, or the Camp Snap 8"],
+    ["Buy a 198 ft multicolor light strand", "Plus about 200 clips. Needed by Sun Dec 6"],
+    ["Buy the advent calendar", "Needed by Dec 1"],
+    ["Buy cards and stamps", "Cards get written Dec 5"],
+    ["Buy real wrapping paper", "Gifts get wrapped Dec 18"],
+    ["Buy new Christmas Eve pajamas", ""],
+    ["Check Polaroid film", ""],
+    ["Confirm the vinyl records are out and the player works", ""]
+  ];
+  function renderTodo() {
+    var box = $("panel-todo");
+    clear(box);
+    var ul = el("ul", "todo");
+    prepItems.forEach(function (p, i) {
+      var li = el("li");
+      var lab = el("label");
+      var cb = document.createElement("input");
+      cb.type = "checkbox"; cb.id = "prep" + i; cb.checked = !!prep[i];
+      cb.addEventListener("change", function () { prep[i] = cb.checked; save("vcg-prep", prep); });
+      var sp = el("span");
+      sp.appendChild(el("span", "tt", p[0]));
+      if (p[1]) sp.appendChild(el("small", "", p[1]));
+      lab.appendChild(cb); lab.appendChild(sp); li.appendChild(lab); ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    var ref = el("div", "ref");
+    ref.appendChild(el("h2", "", "Outdoor lights"));
+    ref.appendChild(el("p", "", "Road-facing top section only: 180 ft. One 198 ft strand covers it with 18 ft to spare. About 200 clips, one per foot."));
+    box.appendChild(ref);
+  }
+
+  // tabs
+  var tabs = ["guide", "month", "todo"];
+  function showTab(name) {
+    if (tabs.indexOf(name) < 0) name = "guide";
+    tabs.forEach(function (t) {
+      $("panel-" + t).hidden = t !== name;
+      $("tab-" + t).setAttribute("aria-selected", t === name ? "true" : "false");
+    });
+  }
+  tabs.forEach(function (t) {
+    $("tab-" + t).addEventListener("click", function () { showTab(t); try { history.replaceState(null, "", "#" + t); } catch (e) { location.hash = t; } });
+  });
+  window.addEventListener("hashchange", function () { showTab(location.hash.replace("#", "")); });
+
+  // clock
+  function tick() {
+    var n = new Date();
+    var h = n.getHours() % 12 || 12, mm = ("0" + n.getMinutes()).slice(-2);
+    $("clock").textContent = DOW[n.getDay()] + " " + MON[n.getMonth()] + " " + n.getDate() + "  " + h + ":" + mm + (n.getHours() < 12 ? " AM" : " PM");
+  }
+  tick(); setInterval(tick, 30000);
+
+  // bulbs
+  var bulbs = $("bulbs");
+  var nb = Math.max(12, Math.floor(Math.min(window.innerWidth, 760) / 26));
+  for (var b = 0; b < nb; b++) bulbs.appendChild(document.createElement("i"));
+
+
+  // VHS tracking band: runs down the screen at random intervals
+  (function () {
+    var band = $("vhs"), wrapEl = document.querySelector(".wrap");
+    if (reduce || !band.animate) return;
+    function run() {
+      var dur = 1400 + Math.random() * 2200, h = window.innerHeight;
+      band.style.height = (50 + Math.random() * 90) + "px";
+      var a = band.animate([
+        { transform: "translateY(-120px)", opacity: 0 },
+        { opacity: 1, offset: .08 },
+        { opacity: 1, offset: .92 },
+        { transform: "translateY(" + (h + 20) + "px)", opacity: 0 }
+      ], { duration: dur, easing: "linear" });
+      if (wrapEl.animate) {
+        wrapEl.animate([{ transform: "translateX(0)" }, { transform: "translateX(" + (Math.random() > .5 ? 2 : -2) + "px)" }, { transform: "translateX(0)" }], { duration: 160, delay: dur * (.2 + Math.random() * .6), easing: "steps(2)" });
+      }
+      a.onfinish = function () { setTimeout(run, 2000 + Math.random() * 7000); };
+    }
+    setTimeout(run, 1500);
+  })();
+
+  function renderAll() { renderNow(); renderGuide(); renderMonth(); renderTodo(); }
+  renderAll();
+  showTab(location.hash.replace("#", ""));
+})();
+</script>
+</body>
+</html>
