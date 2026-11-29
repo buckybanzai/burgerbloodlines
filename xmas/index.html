@@ -129,6 +129,9 @@
   .chk[aria-pressed="true"] { background: var(--green); color: #fff; border-color: var(--ink); }
   .nochk { width: 44px; }
 
+  .pasttoggle { display: block; width: 100%; margin-top: 18px; background: var(--ink); color: #fff; border: 0; padding: 10px 12px; min-height: 44px; font-size: 24px; letter-spacing: .06em; text-transform: uppercase; text-align: left; cursor: pointer; }
+  #pastbox { margin-top: 4px; }
+
   /* month */
   .mname { font-family: var(--display); font-weight: 400; font-size: 28px; color: var(--panel); margin: 20px 0 8px; text-shadow: 2px 2px 0 #fff; }
   .mgrid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
@@ -325,11 +328,10 @@
   function toTop() { try { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); } catch (e) { window.scrollTo(0, 0); } }
 
   // guide
-  function renderGuide() {
-    var box = $("panel-guide");
-    clear(box);
+  var pastOpen = false;
+  function addRows(box, list) {
     var lastWeek = "";
-    entries.forEach(function (e) {
+    list.forEach(function (e) {
       var sun = new Date(e.date.getFullYear(), e.date.getMonth(), e.date.getDate() - e.date.getDay());
       var wk = sun.getTime();
       if (String(wk) !== lastWeek) {
@@ -359,7 +361,7 @@
       }
       row.appendChild(rc);
       if (e.tv) {
-        var c = el("button", "chk", watched[e.key] ? "✓" : "");
+        var c = el("button", "chk", watched[e.key] ? "\u2713" : "");
         c.type = "button"; c.setAttribute("aria-pressed", watched[e.key] ? "true" : "false");
         c.setAttribute("aria-label", "Mark " + dateLabel(e) + " watched");
         c.addEventListener("click", function (ev2) { ev2.stopPropagation(); toggleWatched(e.key); });
@@ -370,6 +372,22 @@
       row.addEventListener("keydown", function (ev3) { if (ev3.key === "Enter" || ev3.key === " ") { ev3.preventDefault(); pick(); } });
       box.appendChild(row);
     });
+  }
+  function renderGuide() {
+    var box = $("panel-guide");
+    clear(box);
+    var upcoming = entries.filter(function (e) { return e.date >= today; });
+    var past = entries.filter(function (e) { return e.date < today; });
+    addRows(box, upcoming);
+    if (past.length) {
+      var tg = el("button", "pasttoggle", (pastOpen ? "\u25BC Hide" : "\u25B6 Show") + " past days (" + past.length + ")");
+      tg.type = "button"; tg.setAttribute("aria-expanded", pastOpen ? "true" : "false"); tg.setAttribute("aria-controls", "pastbox");
+      tg.addEventListener("click", function () { pastOpen = !pastOpen; renderGuide(); });
+      box.appendChild(tg);
+      var pb = el("div"); pb.id = "pastbox"; pb.hidden = !pastOpen;
+      if (pastOpen) addRows(pb, past);
+      box.appendChild(pb);
+    }
   }
 
   // month
